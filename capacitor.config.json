@@ -1,0 +1,27 @@
+{
+  "appId": "com.watchkeeper.app",
+  "appName": "Watchkeeper",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [
+      "earthquake.usgs.gov",
+      "eonet.gsfc.nasa.gov",
+      "api.open-meteo.com",
+      "open.er-api.com",
+      "api.frankfurter.app",
+      "api.gdeltproject.org",
+      "corsproxy.io",
+      "api.allorigins.win",
+      "api.rss2json.com",
+      "rss-to-json-serverless-api.vercel.app"
+    ]
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#0C131D"
+    }
+  }
+}
